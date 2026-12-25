@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
+
+# Build
+.buildozer/
+bin/
+*.apk
+*.aab
+
+# Virtual environment
+venv/
+.venv/
+
+# Secrets
+.env
+.env.*
+
+# Logs
+*.log

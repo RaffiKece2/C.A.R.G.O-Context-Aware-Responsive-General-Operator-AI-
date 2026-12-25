@@ -1,0 +1,19 @@
+[app]
+title = C.A.R.G.O Mobile
+package.name = cargomobile
+package.domain = id.cargo
+source.dir = ..
+source.include_exts = py,png,jpg,jpeg,kv,json,atlas,txt,md
+version = 1.0.1
+requirements = python3,kivy==2.3.1,requests,plyer,pyjnius
+orientation = portrait
+fullscreen = 0
+android.permissions = INTERNET,ACCESS_NETWORK_STATE,RECORD_AUDIO
+android.api = 35
+android.minapi = 23
+android.archs = arm64-v8a, armeabi-v7a
+android.accept_sdk_license = True
+
+[buildozer]
+log_level = 2
+warn_on_root = 1

@@ -1,0 +1,30 @@
+C.A.R.G.O - Ollama conversation engine
+========================================
+
+Model default:
+  qwen2.5-coder:3b
+
+1. Install the Python client in the SAME Python environment used by CARGO:
+   py -m pip install ollama
+
+2. Download the model if it is not already installed:
+   ollama pull qwen2.5-coder:3b
+
+3. Make sure the Ollama service is running:
+   ollama serve
+
+   Default API address: http://127.0.0.1:11434
+
+4. Optional environment variables:
+   OLLAMA_HOST=http://127.0.0.1:11434
+   OLLAMA_MODEL=qwen2.5-coder:3b
+
+5. Start the OpenCode server as usual. OpenCode remains responsible for
+   coding/tool tasks and uses the model configured in config.py.
+
+Routing:
+- Ordinary conversation -> Ollama
+- Image/video/file generation and coding/tool requests -> OpenCode
+
+The Token Saver skill is activated by desktop/server.py and included in
+CARGO.spec for packaged builds.
